@@ -3,7 +3,7 @@
     * [Wpilib + FRC tools](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Wpilib-and-FRC-tools)
     * [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Setup)-Git)
     * [Gradle](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
-    * [(Optional) IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
+    * [(Optional) IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Setup)-IntelliJ-IDEA) 
     * [(Optional) Sourcetree](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
 * [Guides](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Index)-Guides)
     * [Sourcetree](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-Sourcetree)
