@@ -6,7 +6,7 @@
     * [(Optional) IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
     * [(Optional) Sourcetree](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
 * [Guides](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
-    * [Sourcetree](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
+    * [Sourcetree](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-Sourcetree)
     * [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-Git)
     * [IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-IntelliJ-IDEA) 
     * [Gradle](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-Gradle)
