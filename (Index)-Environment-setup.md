@@ -3,7 +3,7 @@
 ## [Wpilib + FRC Tools](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Setup)-Wpilib-and-FRC-tools)
 Contains setup guides for the Wpilib library and other programs that are considered as standard in the FRC competition. These tools are a necessity for each member of the team and are necessary for the programming for most, if not for all of our projects.
 
-## [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
+## [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Setup)-Git)
 Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. We use it in all of our projects, and you need to learn how to use it, even if you want to contribute just a little bit to our projects. 
 
 ## [(Optional) IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
