@@ -8,7 +8,7 @@
 * [Guides](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Sourcetree](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-Git)
-    * [IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
+    * [IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-IntelliJ-IDEA) 
     * [Gradle](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-Gradle)
         * [Gradlerio](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Guide)-Gradle)
     * [Github](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
