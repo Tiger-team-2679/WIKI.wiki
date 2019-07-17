@@ -1,6 +1,6 @@
 # Environment setup
 
-## [Wpilib + FRC Tools](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Wpilib-and-FRC-tools)
+## [Wpilib + FRC Tools](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Setup)-Wpilib-and-FRC-tools)
 Contains setup guides for the Wpilib library and other programs that are considered as standard in the FRC competition. These tools are a necessity for each member of the team and are necessary for the programming for most, if not for all of our projects.
 
 ## [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
