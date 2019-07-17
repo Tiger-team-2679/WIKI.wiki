@@ -1,5 +1,5 @@
 * [Home](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki)
-* [Environment setup](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
+* [Environment setup](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Index)-Environment-setup)
     * [Wpilib + FRC tools](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Wpilib-and-FRC-tools)
     * [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Gradle](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
