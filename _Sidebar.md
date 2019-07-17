@@ -1,1 +1,1 @@
-cool and good
+[Home](./home)
