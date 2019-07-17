@@ -6,7 +6,7 @@ Contains setup guides for the Wpilib library and other programs that are conside
 ## [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Setup)-Git)
 Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. We use it in all of our projects, and you need to learn how to use it, even if you want to contribute just a little bit to our projects. 
 
-## [(Optional) IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
+## [(Optional) IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/(Setup)-IntelliJ-IDEA) 
 IntelliJ IDEA is an IDE used mainly for programming in java (but we can also use it also when programming with many other languages). IntelliJ is a very powerful IDEA, it integrates with Gradle enabling us to preform builds and tasks without using the terminal, and even contains a graphical interface to use Git.
 You may use any other code editor or IDEA, but I personally prefer IntelliJ.
 
