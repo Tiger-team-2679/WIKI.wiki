@@ -10,6 +10,7 @@
     * [Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [IntelliJ IDEA](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
     * [Gradle](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
+        * [Gradlerio](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Github](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
 * [Guidelines](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Git rules](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
