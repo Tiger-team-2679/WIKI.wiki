@@ -9,6 +9,7 @@
     * [Working with Sourcetree](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Working with Git](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [IntelliJ IDEA tips and tricks](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
+    * [Gradlerio](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Github](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
 * [Guidelines](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup)
     * [Git rules](https://github.com/Tiger-team-2679/The-Tiger-Guide/wiki/Environment-setup) 
