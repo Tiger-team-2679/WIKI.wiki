@@ -13,6 +13,7 @@ here you will find a set of guidelines and rules covering the process of creatin
 * Add IntelliJ IDEA usage guide
 * Add Sourcetree usage guide
 * Add Wpilib guides and examples for usage
+* Check spelling and grammar of everything
 
 ### Notes
 
