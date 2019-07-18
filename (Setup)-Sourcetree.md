@@ -12,7 +12,7 @@ From the ZIP file you download, click the application file (EXE for Windows or D
 
 ![Login 1](https://github.com/Tiger-team-2679/WIKI/blob/master/img/sourcetree/Login1.png)
 
-* Use the default options as you enter your GitHub credentials.
+* Click on the Github button, and use the default options as you enter your GitHub credentials.
 
 ![Login 2](https://github.com/Tiger-team-2679/WIKI/blob/master/img/sourcetree/Login2.png)
 
