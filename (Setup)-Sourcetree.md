@@ -2,6 +2,7 @@
 
 ## Before you start
 * Please follow the [Github guide](https://github.com/Tiger-team-2679/WIKI/wiki/(Guide)-Github).
+
 ## Installation 
 
 * Go to the [Sourcetree website](https://www.sourcetreeapp.com/) and click the download button.
