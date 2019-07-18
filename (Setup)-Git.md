@@ -1,5 +1,8 @@
 # Git setup 
 
+## Before you start
+* Please follow the [Github guide](https://github.com/Tiger-team-2679/WIKI/wiki/(Guide)-Github), you will need to use the same email address as you used their in this process.
+
 ## Installation
 
 * Go to https://git-scm.com/ and download the latest version:
@@ -10,7 +13,7 @@
 
 ## Configuration
 
-Now you need to setup your name & email for – This will be you signature in Git, so your commits will identify your as their author you.
+Now you need to setup your name & email for – This will be you signature in Git, so your commits will identify your as their author you. Because we use Github, it's important to use the same email address as you signed up with to your Github account.
 
 * Type the following commands:
 
