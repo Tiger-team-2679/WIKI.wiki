@@ -13,3 +13,7 @@ here you will find a set of guidelines and rules covering the process of creatin
 * Add IntelliJ IDEA usage guide
 * Add Sourcetree usage guide
 * Add Wpilib guides and examples for usage
+
+### Notes
+
+* maybe adding page for guidelines isn't necessary, we could just put them in the usage guides. 
