@@ -7,4 +7,6 @@ here you will find a set of guidelines and rules covering the process of creatin
 * Finish the GitHub guide page
 * Add table of contents to all of the pages
 * Add IntelliJ IDEA setup page
-* Add IntelliJ IDEA setup page
+* Add Wpilib and FRC Tools setup page
+* Add Gradle and Gradlerio usage guide
+* Add Wpilib guides and examples for usage
