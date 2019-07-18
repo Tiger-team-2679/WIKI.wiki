@@ -1,4 +1,6 @@
-## Git Installation
+#Git setup 
+
+## Installation
 
 * Go to https://git-scm.com/ and download the latest version:
 
@@ -6,7 +8,7 @@
 
 * This is a simple installation, press “Next” until you’re done.
 
-## Git Setup
+## Configuration
 
 Now you need to setup your name & email for – This will be you signature in Git, so your commits will identify your as their author you.
 
