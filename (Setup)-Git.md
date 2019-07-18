@@ -1,7 +1,7 @@
 # Git setup 
 
 ## Before you start
-* Please follow the [Github guide](https://github.com/Tiger-team-2679/WIKI/wiki/(Guide)-Github), you will need to use the same email address as you used their in this process.
+* Please follow the [Github guide](https://github.com/Tiger-team-2679/WIKI/wiki/(Guide)-Github), you will need to use the same email address as you used their.
 
 ## Installation
 
